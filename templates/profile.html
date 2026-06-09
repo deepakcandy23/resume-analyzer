@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profile</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/dashboard.css') }}">
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <h2>ResumeAI</h2>
+
+    <a href="/dashboard">Dashboard</a>
+    <a href="/upload">Upload Resume</a>
+    <a href="/profile">Profile</a>
+    <a href="/logout">Logout</a>
+
+</div>
+
+<div class="main">
+
+    <h1>User Profile</h1>
+
+    <div class="card">
+
+        <h2>Name</h2>
+        <p>{{ username }}</p>
+
+    </div>
+
+    <br>
+
+    <div class="card">
+
+        <h2>Email</h2>
+        <p>{{ email }}</p>
+
+    </div>
+
+</div>
+
+</body>
+</html>

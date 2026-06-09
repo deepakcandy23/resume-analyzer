@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+    background: #111827;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: #3b82f6;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    margin-left: 25px;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: #3b82f6;
+}
+
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.hero h1 {
+    font-size: 70px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 22px;
+    color: #cbd5e1;
+    margin-bottom: 30px;
+}
+
+.hero button {
+    padding: 15px 35px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    background: #3b82f6;
+    color: white;
+    cursor: pointer;
+}
+
+.hero button:hover {
+    background: #2563eb;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 60px;
+}
+
+.card {
+    width: 300px;
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 20px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card h2 {
+    margin-bottom: 15px;
+}

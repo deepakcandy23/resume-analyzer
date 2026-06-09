@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/dashboard.css') }}">
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <h2>ResumeAI</h2>
+
+    <a href="/dashboard">🏠 Dashboard</a>
+
+    <a href="/upload">📄 Upload Resume</a>
+
+    <a href="#">📊 ATS Score</a>
+
+    <a href="#">🧠 Skill Analysis</a>
+
+    <a href="#">👤 Profile</a>
+
+    <a href="/logout">🚪 Logout</a>
+
+</div>
+
+<div class="main">
+
+    <h1>Welcome {{ username }} 👋</h1>
+
+    <div class="cards">
+
+        <div class="card">
+            <h2>ATS Score</h2>
+            <p>85%</p>
+        </div>
+
+        <div class="card">
+            <h2>Skills Found</h2>
+            <p>18</p>
+        </div>
+
+        <div class="card">
+            <h2>Missing Skills</h2>
+            <p>4</p>
+        </div>
+
+        <div class="card">
+            <h2>Resumes Uploaded</h2>
+            <p>1</p>
+        </div>
+
+    </div>
+
+    <br><br>
+
+    <div class="card">
+
+        <h2>Quick Actions</h2>
+
+        <br>
+
+        <a href="/upload">
+            <button>Upload New Resume</button>
+        </a>
+
+    </div>
+
+    <br><br>
+
+    <div class="card">
+
+        <h2>Career Suggestions</h2>
+
+        <br>
+
+        <ul>
+            <li>Learn AWS for Cloud Roles</li>
+            <li>Improve React Skills</li>
+            <li>Add Projects to Resume</li>
+            <li>Practice DSA for Interviews</li>
+            <li>Build Full Stack Applications</li>
+        </ul>
+
+    </div>
+
+</div>
+
+</body>
+</html>
+<br><br>
+
+<div class="card">
+
+    <h2>Resume History</h2>
+
+    <br>
+
+    <table>
+
+        <tr>
+            <th>File</th>
+            <th>ATS Score</th>
+        </tr>
+
+        {% for result in results %}
+
+        <tr>
+
+            <td>{{ result.filename }}</td>
+
+            <td>{{ result.ats_score }}%</td>
+
+        </tr>
+
+        {% endfor %}
+
+    </table>
+
+</div>

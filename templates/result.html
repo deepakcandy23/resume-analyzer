@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resume Analysis Result</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/dashboard.css') }}">
+</head>
+
+<body>
+
+<div class="main">
+
+    <h1>Resume Analysis Result</h1>
+
+    <div class="card">
+
+        <h2>ATS Score</h2>
+
+        <div class="progress-bar">
+            <div class="progress"
+                 style="width: {{ score }}%;">
+            </div>
+        </div>
+
+        <br>
+
+        <p>{{ score }}%</p>
+
+    </div>
+
+    <br>
+
+    <div class="card">
+
+        <h2>Skills Found</h2>
+
+        <ul>
+            {% for skill in skills %}
+            <li>{{ skill }}</li>
+            {% endfor %}
+        </ul>
+
+    </div>
+
+    <br>
+
+    <div class="card">
+
+        <h2>Missing Skills</h2>
+
+        <ul>
+            {% for skill in missing_skills %}
+            <li>{{ skill }}</li>
+            {% endfor %}
+        </ul>
+
+    </div>
+
+    <br>
+
+    <div class="card">
+
+        <h2>AI Suggestions</h2>
+
+        <ul>
+            {% for skill in missing_skills[:5] %}
+            <li>Learn {{ skill }} to improve your ATS score.</li>
+            {% endfor %}
+        </ul>
+
+    </div>
+
+</div>
+
+</body>
+</html>
